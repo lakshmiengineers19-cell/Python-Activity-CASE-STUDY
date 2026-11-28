@@ -1,8 +1,8 @@
 # Python ABL Assignment
 
 **Student Details**
-- Name: D.NIKHILA SRUTHI
-  
+- Name: D. NIKHILA SRUTHI
+
 - Branch: CSE
 - Section: Your Section
 
@@ -19,9 +19,11 @@
 10. Student Marks Matrix Analysis
 
 ## Project Description
-This repository contains 10 Python programs with algorithms, source code, test cases, and VS Code output screenshots.
+This repository contains 10 Python programs with source code, algorithms, test cases, and VS Code screenshots.
 
 ## PDF Report
-[Download All 10 Python ABL Case Studies](sandbox:/mnt/data/All_10_Case_Studies_VSCode.pdf)
+[Click Here to Open PDF](All_10_Case_Studies_VSCode.pdf)
 
-**Tools Used:** Python, VS Code, GitHub.# Python-Activity-CASE-STUDY
+## Tools Used
+Python, VS Code, GitHub.# Python ABL Assignment
+
