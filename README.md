@@ -2,9 +2,9 @@
 
 **Student Details**
 - Name: D. NIKHILA SRUTHI
-- Roll no:(NRI):26000467
+- Roll Number:(NRI) 26000467 
 - Branch: CSE
-- Section: SECTION-1
+- Section:  Section-1
 
 ## Selected 10 Case Studies
 1. Progressive Electricity Billing
